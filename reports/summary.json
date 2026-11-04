@@ -1,0 +1,27 @@
+{
+  "first_month": "1853-01",
+  "last_month": "2021-12",
+  "monthly_records": 2028,
+  "missing": {
+    "tmax": 147,
+    "tmin": 147,
+    "af": 147,
+    "rain": 1,
+    "sun": 928
+  },
+  "estimated": {
+    "tmax": 14,
+    "tmin": 5,
+    "af": 5,
+    "rain": 4,
+    "sun": 16
+  },
+  "complete_years": {
+    "tmax": 156,
+    "tmin": 156,
+    "af": 156,
+    "rain": 168,
+    "sun": 89
+  },
+  "provisional_months": 12
+}

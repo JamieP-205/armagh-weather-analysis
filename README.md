@@ -1,5 +1,7 @@
 # Armagh weather analysis
 
+[Portfolio case study](https://jamieparr.dev/projects/armagh-weather-analysis/)
+
 Temperature, rainfall, sunshine and frost records from Armagh Observatory, analysed in Excel and Python. The project includes my SRC Newry Big Data and Business Analytics workbook, charts, CSV files and a browser report.
 
 ![Armagh annual observations](reports/overview.png)

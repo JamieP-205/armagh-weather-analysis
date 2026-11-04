@@ -130,11 +130,11 @@ body{{margin:0;background:#f7f8fa;color:#172c39;font:17px/1.6 system-ui,sans-ser
 </style><main><p class="meta">Jamie Parr · Armagh weather analysis</p>
 <h1>Armagh weather analysis</h1><p class="lead">{len(records):,} monthly records covering {summary["first_month"]} to {summary["last_month"]}.</p>
 <p>Temperature, rainfall, sunshine and frost records, analysed in Excel and Python. Missing readings stay blank in the CSV files. Estimated and provisional readings are marked.</p>
-<nav><a href="../workbook/armagh-analysis.xlsx">Excel coursework workbook</a><a href="monthly.csv">Monthly CSV</a><a href="annual.csv">Annual CSV</a><a href="../README.md">Project notes</a></nav>
+<nav aria-label="Project files"><a href="https://github.com/JamieP-205/armagh-weather-analysis">Source code and project notes</a><a href="../workbook/armagh-analysis.xlsx">Excel coursework workbook</a><a href="monthly.csv">Monthly CSV</a><a href="annual.csv">Annual CSV</a></nav>
 <h2>Annual observations</h2><img src="overview.svg" alt="Four time-series charts showing Armagh annual mean temperatures, total rainfall, sunshine hours and frost days from 1853 to 2021, with gaps for incomplete years.">
 <p class="meta">Annual values require all 12 months. Temperature means are weighted by calendar days. Gaps indicate unavailable annual values. Estimated and provisional readings remain included and are flagged in the CSV.</p>
 <h2>Data coverage</h2><p>Missing values are not zero. The archive contains {summary["provisional_months"]} provisional months. The charts use the data saved for the coursework.</p>
-<table><thead><tr><th>Measure</th><th>Missing months</th><th>Estimated months</th><th>Complete years</th></tr></thead><tbody>{rows}</tbody></table>
+<table><caption>Available observations for each weather measure</caption><thead><tr><th scope="col">Measure</th><th scope="col">Missing months</th><th scope="col">Estimated months</th><th scope="col">Complete years</th></tr></thead><tbody>{rows}</tbody></table>
 <h2>About the project</h2><p>The Excel workbook uses zero for missing readings. The Python analysis keeps them as missing and only calculates an annual value when all twelve months are available. This means the results differ where data is missing. See the project notes for the calculation rules.</p>
 <p>Data source: <a href="https://www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data">Met Office historic station data</a>, Armagh. The repository uses the saved coursework snapshot, not the latest observations.</p></main></html>'''
     (out / "index.html").write_text(page, encoding="utf-8")

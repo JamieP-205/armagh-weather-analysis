@@ -11,3 +11,7 @@ jobs:
         with:
           python-version: '3.14'
       - run: python -m unittest -v
+      - run: python -m pip install -r requirements.txt
+      - run: python analyze.py
+      - name: Check the data reports are reproducible
+        run: git diff --exit-code -- reports/annual.csv reports/monthly.csv reports/summary.json

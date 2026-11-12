@@ -1,5 +1,5 @@
 import unittest
-from analyze import reading, parse, annual
+from analyze import ROOT, reading, parse, annual
 
 
 class AnalysisTests(unittest.TestCase):
@@ -41,6 +41,17 @@ class AnalysisTests(unittest.TestCase):
         result = annual(data)[0]
         self.assertIsNone(result["sun"])
         self.assertEqual(result["rain"], 120)
+
+    def test_real_data_annual_temperature(self):
+        records = parse((ROOT / "data/armaghdata.txt").read_text(encoding="utf-8-sig"))
+        result = next(r for r in annual(records) if r["year"] == 1900)
+        self.assertAlmostEqual(result["tmax"], 12.715068, places=6)
+
+    def test_real_data_annual_rainfall(self):
+        records = parse((ROOT / "data/armaghdata.txt").read_text(encoding="utf-8-sig"))
+        result = next(r for r in annual(records) if r["year"] == 1853)
+        self.assertEqual(len(records), 2028)
+        self.assertAlmostEqual(result["rain"], 636.3, places=6)
 
 
 if __name__ == "__main__":

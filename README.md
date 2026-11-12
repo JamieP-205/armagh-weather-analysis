@@ -37,7 +37,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe analyze.py
 ```
 
-Open `reports/index.html`. Eight tests cover missing versus zero, measurement flags, invalid tokens, duplicate months, incomplete years, provisional readings, leap-year weighting and per-measure completeness.
+Open `reports/index.html`. Ten tests cover missing versus zero, measurement flags, invalid tokens, duplicate months, incomplete years, provisional readings, leap-year weighting, per-measure completeness and two annual values from the real dataset.
 
 ## Data source
 

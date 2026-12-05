@@ -42,3 +42,7 @@ Open `reports/index.html`. Ten tests cover missing versus zero, measurement flag
 ## Data source
 
 Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Source: [Met Office historic station data](https://www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data), Armagh. Crown copyright. See [licensing information](https://www.metoffice.gov.uk/policies/legal).
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The weather data is Crown copyright and stays under the Open Government Licence above.

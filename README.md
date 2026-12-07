@@ -4,6 +4,8 @@
 
 Temperature, rainfall, sunshine and frost records from Armagh Observatory, analysed in Excel and Python. The project includes my SRC Newry Big Data and Business Analytics workbook, charts, CSV files and a browser report.
 
+The workbook was coursework for my Level 3 course at SRC Newry (2022 to 2024). It was uploaded here in November 2026, so the commit history starts then.
+
 ![Armagh annual observations](reports/overview.png)
 
 ## Explore
